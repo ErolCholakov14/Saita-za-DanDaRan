@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AutoMarket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>AutoMarket</h1>
+    <p>Намерете вашата кола</p>
+
+    <hr>
+
+    <h2>Начало</h2>
+
+    <p>Добре дошли в AutoMarket!
+    Тук можете да разгледате различни автомобили
+    и да изберете подходящия за вас.</p>
+
+    <h2>Автомобили</h2>
+    <input type="text" id="search" placeholder="Търси марка...">
+
+    <button onclick="searchCar()">Търси</button>
+
+
+    <div class="cars">
+        <div class="car">
+            <h3>BMW 320d</h3>
+            <img src="images/bmw.jpg" width="300">
+            <p>Година: 2015</p>
+            <p>Гориво: Дизел</p>
+            <p>Цена: 18 000 лв.</p>
+            <button onclick="showPhone()">
+            Свържи се с продавача
+            </button>
+
+            <p id="phone"></p>
+        </div>
+
+        <hr>
+
+        <div class="car">
+            <h3>Audi A4</h3>
+            <img src="images/audi.jpg" width="300">
+            <p>Година: 2017</p>
+            <p>Гориво: Бензин</p>
+            <p>Цена: 22 000 лв.</p>
+            <button onclick="showPhone2()">
+            Свържи се с продавача
+            </button>
+
+            <p id="phone2"></p>
+        </div>
+
+        <hr>
+
+        <div class="car">
+            <h3>Mercedes C-Class</h3>
+            <img src="images/mercedes.jpg" width="300">
+            <p>Година: 2016</p>
+            <p>Гориво: Дизел</p>
+            <p>Цена: 25 000 лв.</p>
+            <button onclick="showPhone3()">
+            Свържи се с продавача
+            </button>
+
+            <p id="phone3"></p>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
