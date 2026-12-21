@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AutoMarket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>AutoMarket</h1>
+        <p>Намерете вашата кола</p>
+    </header>
+
+    <h2>Добре дошли в AutoMarket!</h2>
+
+    <p>
+        Тук можете да разгледате различни автомобили
+        и да изберете подходящия за вас.
+    </p>
+
+    <h2>Автомобили</h2>
+
+    <div class="filters">
+
+        <input type="text" id="search"
+        placeholder="Търси марка или модел...">
+
+        <select id="fuel">
+            <option value="">Всички горива</option>
+            <option value="Дизел">Дизел</option>
+            <option value="Бензин">Бензин</option>
+            <option value="Газ">Газ</option>
+            <option value="Хибрид">Хибрид</option>
+        </select>
+
+        <select id="year">
+            <option value="0">Всички години</option>
+            <option value="2015">От 2015 г.</option>
+            <option value="2017">От 2017 г.</option>
+            <option value="2020">От 2020 г.</option>
+        </select>
+
+        <select id="price">
+            <option value="0">Всички цени</option>
+            <option value="15000">До 15 000 euro.</option>
+            <option value="20000">До 20 000 euro.</option>
+            <option value="25000">До 25 000 euro.</option>
+            <option value="30000">До 30 000 euro.</option>
+        </select>
+
+        <button onclick="searchCar()">Филтрирай</button>
+        <button onclick="resetFilters()" class="reset">Изчисти</button>
+
+    </div>
+
+    <div class="cars">
+
+        <div class="car" data-fuel="Дизел" data-year="2015" data-price="18000">
+            <h3>BMW 320d</h3>
+            <img src="images/bmw.jpg">
+            <p>Година: 2015</p>
+            <p>Двигател: Дизел</p>
+            <p class="price">Цена: 18 000 euro.</p>
+
+            <button onclick="showPhone(this)">
+                Свържи се с продавача
+            </button>
+            <p class="phone"></p>
+        </div>
+
+        <div class="car" data-fuel="Бензин" data-year="2017" data-price="22000">
+            <h3>Audi A4</h3>
+            <img src="images/audi.jpg">
+            <p>Година: 2017</p>
+            <p>Двигател: Бензин</p>
+            <p class="price">Цена: 22 000 euro.</p>
+
+            <button onclick="showPhone(this)">
+                Свържи се с продавача
+            </button>
+            <p class="phone"></p>
+        </div>
+
+        <div class="car" data-fuel="Дизел" data-year="2016" data-price="25000">
+            <h3>Mercedes C-Class</h3>
+            <img src="images/mercedes.jpg">
+            <p>Година: 2016</p>
+            <p>Двигател: Дизел</p>
+            <p class="price">Цена: 25 000 euro.</p>
+
+            <button onclick="showPhone(this)">
+                Свържи се с продавача
+            </button>
+            <p class="phone"></p>
+        </div>
+
+        <div class="car" data-fuel="Бензин" data-year="2020" data-price="28000">
+            <h3>Volkswagen Golf 5</h3>
+            <img src="images/vw.jpg">
+            <p>Година: 2012</p>
+            <p>Двигател: Бензин</p>
+            <p class="price">Цена: 28 000 euro.</p>
+
+            <button onclick="showPhone(this)">
+                Свържи се с продавача
+            </button>
+            <p class="phone"></p>
+        </div>
+
+        <div class="car" data-fuel="Хибрид" data-year="2021" data-price="30000">
+            <h3>Toyota Corolla</h3>
+            <img src="images/toyota.jpg">
+            <p>Година: 2021</p>
+            <p>Двигател: Хибрид</p>
+            <p class="price">Цена: 30 000 euro.</p>
+
+            <button onclick="showPhone(this)">
+                Свържи се с продавача
+            </button>
+            <p class="phone"></p>
+        </div>
+
+        <div class="car" data-fuel="Газ" data-year="2018" data-price="14000">
+            <h3>Ford Focus</h3>
+            <img src="images/ford.jpg">
+            <p>Година: 2018</p>
+            <p>Двигател: Газ</p>
+            <p class="price">Цена: 14 000 euro.</p>
+
+            <button onclick="showPhone(this)">
+                Свържи се с продавача
+            </button>
+            <p class="phone"></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
